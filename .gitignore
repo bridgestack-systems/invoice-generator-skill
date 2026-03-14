@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Local env (not used here, but good practice)
+.env
+.env.local
+
+# Dependencies (if ever added)
+node_modules/
+
+# Build output (if ever added)
+dist/
+build/
